@@ -1,3 +1,5 @@
+# Supporting the Project
+
 Aside from bug reports, suggestions and pull requests, you can contribute to the CoffeeCraft endeavors by supporting us financially.
 
 Please make donations only with the intent to **encourage the people who are working on content you enjoy playing**, not to gain advantages over other players in regards to your feature suggestions or your in-game experience.
